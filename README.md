@@ -1,2 +1,2 @@
-# java_http_t
+# `java_http_t`
 HTTP types for Java
